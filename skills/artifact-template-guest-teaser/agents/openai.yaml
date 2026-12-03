@@ -1,0 +1,7 @@
+interface:
+  display_name: "陈鲁豫·慢谈 Guest Teaser 海报"
+  short_description: "Create images with the 陈鲁豫·慢谈 Guest Teaser 海报 template"
+  icon_large: "./assets/preview.png"
+  default_prompt: "Use $artifact-template-guest-teaser to create an image with this template."
+policy:
+  allow_implicit_invocation: true
