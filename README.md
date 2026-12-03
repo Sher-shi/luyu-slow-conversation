@@ -2,11 +2,24 @@
 
 《陈鲁豫·慢谈》EP 高赞评论长图 Codex Skill。
 
-接手人只需提供期数、嘉宾、完整播客标题和约 10 张 B 站评论截图，即可生成同款 1080 px 宽评论长图。Skill 会提取头像、昵称和评论正文，忽略点赞量等会变化的平台数据，并使用保留的原始 Logo 与模板资产进行确定性排版。
+只需提供期数、嘉宾、完整播客标题和约 10 张 B 站评论截图，即可生成同款 1080 px 宽评论长图。Skill 会提取头像、昵称和评论正文，忽略点赞量等会变化的平台数据，并使用保留的原始 Logo 与模板资产进行确定性排版。
 
-## 安装
+## 安装（二选一）
 
-将 `artifact-template-ep` 文件夹复制到个人 Codex Skills 目录：
+### 方法一：把 GitHub 地址发给 AI
+
+直接把下面这句话发给 Codex 或其他支持安装 Codex Skill 的 AI：
+
+```text
+请安装这个 Codex Skill：
+https://github.com/Sher-shi/luyu-slow-conversation/tree/main/artifact-template-ep
+```
+
+安装完成后，重启或刷新 Codex，通过 `$artifact-template-ep` 调用。
+
+### 方法二：手动安装
+
+下载或克隆本仓库，将 `artifact-template-ep` 文件夹复制到个人 Codex Skills 目录：
 
 ```text
 ~/.codex/skills/artifact-template-ep
